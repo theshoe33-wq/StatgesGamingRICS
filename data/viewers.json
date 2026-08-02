@@ -1,0 +1,86 @@
+{
+  "total": 9,
+  "viewers": [
+    {
+      "username": "statchesgaming",
+      "karma": 198.0,
+      "coins": 2232,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "139212489"
+      }
+    },
+    {
+      "username": "sery_bot",
+      "karma": 100.0,
+      "coins": 448,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "402337290"
+      }
+    },
+    {
+      "username": "cyndy817",
+      "karma": 100.0,
+      "coins": 310,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "493485282"
+      }
+    },
+    {
+      "username": "thedancing_chef",
+      "karma": 100.0,
+      "coins": 580,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "40015913"
+      }
+    },
+    {
+      "username": "meldmomma",
+      "karma": 100.0,
+      "coins": 300,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "544624740"
+      }
+    },
+    {
+      "username": "chasetotheface",
+      "karma": 100.0,
+      "coins": 376,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "483986174"
+      }
+    },
+    {
+      "username": "screeeeeeeeeeb",
+      "karma": 198.0,
+      "coins": 2549,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "593945286"
+      }
+    },
+    {
+      "username": "kanes_lost",
+      "karma": 100.0,
+      "coins": 360,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "211916151"
+      }
+    },
+    {
+      "username": "billyjackofallgames",
+      "karma": 100.0,
+      "coins": 430,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "153018746"
+      }
+    }
+  ]
+}
