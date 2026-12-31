@@ -1,23 +1,17 @@
 {
-  "exportedAt": "2026-08-02T15:01:37.1086306Z",
-  "totalActiveMods": 42,
+  "exportedAt": "2026-12-31T02:31:34.7785242Z",
+  "totalActiveMods": 40,
   "mods": [
     {
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
-      "version": null
+      "version": "1.59.0"
     },
     {
       "author": "Ludeon Studios",
       "name": "Anomaly",
       "steamId": null,
-      "version": null
-    },
-    {
-      "author": "AUTOMATIC",
-      "name": "Bionic icons",
-      "steamId": "1677616980",
       "version": null
     },
     {
@@ -30,7 +24,7 @@
       "author": "Andreas Pardeike",
       "name": "Camera+",
       "steamId": "867467808",
-      "version": "3.4.4.0"
+      "version": "3.4.11.0"
     },
     {
       "author": "CrashM",
@@ -52,7 +46,7 @@
     },
     {
       "author": "Spdskatr,  CaesarV6",
-      "name": "Damage Indicators [1.6]",
+      "name": "Damage Indicators [1.7]",
       "steamId": "2016331497",
       "version": null
     },
@@ -60,25 +54,25 @@
       "author": "Dubwise",
       "name": "Dubs Bad Hygiene",
       "steamId": "836308268",
-      "version": "3.1.2800"
+      "version": "3.2.3260"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Central Heating",
       "steamId": "2619214952",
-      "version": "1.1.1012"
+      "version": "1.1.1437"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Mint Menus",
       "steamId": "1446523594",
-      "version": "1.3.1247"
+      "version": "1.3.1704"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Skylights",
       "steamId": "833899765",
-      "version": "1.5.2642"
+      "version": "1.5.3097"
     },
     {
       "author": "Kosaro",
@@ -90,13 +84,13 @@
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "2.4.2.0"
+      "version": "3.0.5.0"
     },
     {
-      "author": "Orion",
-      "name": "Hospitality",
-      "steamId": "753498552",
-      "version": null
+      "author": "Zaljerem",
+      "name": "Hospitality (Continued)",
+      "steamId": "3509486825",
+      "version": "1.2.0"
     },
     {
       "author": "Ludeon Studios",
@@ -111,9 +105,9 @@
       "version": null
     },
     {
-      "author": "Krypt",
-      "name": "ModDiff",
-      "steamId": "2200054867",
+      "author": "Mehni",
+      "name": "Numbers",
+      "steamId": "1414302321",
       "version": null
     },
     {
@@ -123,15 +117,9 @@
       "version": null
     },
     {
-      "author": "Mehni",
-      "name": "Pick Up And Haul",
-      "steamId": "1279012058",
-      "version": null
-    },
-    {
-      "author": "InfinitySamurai",
-      "name": "RimConnect",
-      "steamId": "1880784338",
+      "author": "Meme Goddess",
+      "name": "Pick Up And Haul - Continued",
+      "steamId": "3526273433",
       "version": null
     },
     {
@@ -201,7 +189,7 @@
       "version": null
     },
     {
-      "author": "OskarPotocki,  Atlas,  Kikohi,  Sarg,  Sokyran",
+      "author": "OskarPotocki,  Taranchuk ,  Sarg,  Sokyran",
       "name": "Vanilla Furniture Expanded",
       "steamId": "1718190143",
       "version": null
